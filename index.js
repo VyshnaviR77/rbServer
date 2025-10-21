@@ -11,8 +11,9 @@ const router = jsonSever.router('db.json')
 const middleware = jsonSever.defaults()
 
 // tell  the server to use router and middleware 
-rBuilderServer.use(router)
 rBuilderServer.use(middleware)
+rBuilderServer.use(router)
+
 
 // set the port
 const PORT = process.env.PORT || 3000
